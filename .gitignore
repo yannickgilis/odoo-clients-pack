@@ -1,0 +1,6 @@
+app/.venv/
+__pycache__/
+*.zip
+version.json
+.DS_Store
+.env*

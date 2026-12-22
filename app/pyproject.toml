@@ -1,0 +1,9 @@
+[project]
+name = "compta-clients"
+version = "1.0.0"
+description = "Connecteur Odoo en lecture seule, un dossier par client"
+requires-python = ">=3.12,<3.14"
+dependencies = ["mcp>=1.12,<2", "keyring>=25", "certifi"]
+
+[tool.uv]
+package = false
